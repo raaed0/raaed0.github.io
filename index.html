@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masumur Rahman - Full-Stack Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-container">
+            <div class="loading-spinner"></div>
+            <h2>Masumur Rahman</h2>
+            <p>Full-Stack Engineer</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-logo">
+                <i class="fas fa-terminal"></i>
+                <span>MasumRR</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#methodologies">Process</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#contact" class="btn-nav btn-primary" style="text-decoration:none;">Let's Collaborate</a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-animation"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="hero-badge-icon">&#128640;</span>
+                    Full-Stack Engineer
+                </div>
+                <h1 class="hero-title">
+                    I architect and ship products that connect <span class="highlight">Frontends</span> to
+                    <span class="highlight-secondary">Rust + Go backends</span> while keeping Android & Automation clients in sync.
+                </h1>
+                <p class="hero-description">
+                    Over the years I've partnered with growth-stage teams to design Angular, React & Vanilla JavaScript surfaces, scale event-driven services, tune SQL models, and harden Kotlin + hybrid Android apps experiences that have to work online or off.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>See Selected Work</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="mailto:hello@masumur.dev" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email Me</span>
+                    </a>
+                </div>
+                <!-- <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">24</span>
+                        <span class="stat-label">Products shipped</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">140M+</span>
+                        <span class="stat-label">Requests/day served</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">11</span>
+                        <span class="stat-label">Teams guided</span>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+           <!-- <span>Scroll to explore</span> -->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    
+<section id="about" class="about-section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-badge">About Me</span>
+            <h2 class="section-title">Full-Stack Systems Engineer</h2>
+            <p class="section-description">
+                I operate across the full product surface - mapping UX, building APIs, tuning data models, CI/CD, deployments and keeping Android plus Automation clients talking to the cloud.
+            </p>
+        </div>
+        <div class="about-bento-grid">
+            <!-- <div class="about-card about-card--featured">
+                <div class="about-card-header">
+                    <i class="fas fa-rocket"></i>
+                    <h3>Systems at every layer</h3>
+                </div>
+                <p>I pair discovery workshops with fast prototyping to align stakeholders, then harden the stack with typed contracts, observability, and documented handoffs.</p>
+                <div class="about-metrics">
+                    <div class="metric">
+                        <span class="metric-value">140M+</span>
+                        <span class="metric-label">Requests/day</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-value">5-7</span>
+                        <span class="metric-label">Deploys/week</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-card">
+                <div class="about-card-header">
+                    <i class="fas fa-users"></i>
+                    <h3>Partnership style</h3>
+                </div>
+                <p>Fractional tech leadership for teams that need someone who can code review Rust services in the morning and pair on Angular states in the afternoon.</p>
+                <div class="leadership-icons">
+                    <div class="leadership-icon">&#129309;</div>
+                    <div class="leadership-icon">&#128755;</div>
+                    <div class="leadership-icon">&#9881;</div>
+                </div>
+            </div> -->
+            <div class="about-card">
+                <div class="about-card-header">
+                    <i class="fas fa-diagram-project"></i>
+                    <h3>Architecture loops</h3>
+                </div>
+                <p>From frontend to rust/go based backends, microservices, Implementing CI/CD pipelines and cloud deployments with Kubernetes and Docker.</p>
+                <div class="strategy-visual">
+                    <div class="strategy-step">Discover</div>
+                    <div class="strategy-step">Prototype</div>
+                    <div class="strategy-step">Scale</div>
+                </div>
+            </div>
+            <div class="about-card about-card--skills">
+                <div class="about-card-header">
+                    <i class="fas fa-cogs"></i>
+                    <h3>Core stack</h3>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <span class="skill-name">Typescript &middot; React &middot; Angular</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--progress: 97%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Rust &middot; Go services</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--progress: 92%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">SQL &middot; Data modeling</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--progress: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Android &middot; Kotlin &middot; Embedded</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--progress: 86%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Projects Showcase -->
+    
+<section id="projects" class="projects-section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-badge">Featured Work</span>
+            <h2 class="section-title">Project Showcase</h2>
+            <p class="section-description">
+                Shipping resilient platforms that blend Typescript, React, Angular, Rust, Go, SQL, Android, Kotlin, and embedded runtimes.
+            </p>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card project-card--featured">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=60" alt="Android app developent" />
+                </div>
+                <div class="project-content">
+                    <h3>Led the developent of Android apps</h3>
+                    <p></p>
+                    <div class="project-metrics">
+                        <div class="project-metric">
+                            <span class="metric-value">32</span>
+                            <span class="metric-label">Android apps</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="metric-value">100%</span>
+                            <span class="metric-label">Published on Google Play Store</span>
+                        </div>
+                        <div class="project-metric">
+                            <span class="metric-value">100%</span>
+                            <span class="metric-label">Maintained Google Play Console compliance</span>
+                        </div>
+                    </div>
+                    <div class="project-technologies">
+                        <span class="tech-tag">Kotlin</span>
+                        <span class="tech-tag">Capacitor</span>
+                        <span class="tech-tag">Apache Cordova</span>
+                        <span class="tech-tag">Flutter</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=600&q=60" alt="PulseOps Automation" />
+                </div>
+                <div class="project-content">
+                    <h3>Automation with Intelligence</h3>
+                    <p>Led the team building Rust based social media automation platforms implementing anti-bot-detection algorithms</p>
+                    <div class="project-technologies">
+                        <span class="tech-tag">Rust</span>
+                        <span class="tech-tag">egui</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">Go</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=60" alt="Atlas Offline Payments" />
+                </div>
+                <div class="project-content">
+                    <h3>Wrapbootstrap</h3>
+                    <p>Developed SPA admin dashboard templates using JavaScript, SCSS/Less, AJAX, and Gulp. Implemented responsive design for early mobile devices.</p>
+                    <div class="project-technologies">
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">SCSS/Less</span>
+                        <span class="tech-tag">Ember.js</span>
+                        <span class="tech-tag">Gulp</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=600&q=60" alt="Relay Collaboration OS" />
+                </div>
+                <div class="project-content">
+                    <h3>Relay Collaboration OS</h3>
+                    <p>Multi-brand workspace featuring synced canvases, secure extension marketplace, and tokenized design system.</p>
+                    <div class="project-technologies">
+                        <span class="tech-tag">Typescript</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Go</span>
+                        <span class="tech-tag">GraphQL</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=60" alt="FieldOps Assist" />
+                </div>
+                <div class="project-content">
+                    <h3>FieldOps Assist</h3>
+                    <p>AI-enabled assistant for field engineers with offline prompts, work orders, and IoT diagnostics backed by Go sync engine.</p>
+                    <div class="project-technologies">
+                        <span class="tech-tag">React Native</span>
+                        <span class="tech-tag">Go</span>
+                        <span class="tech-tag">SQL</span>
+                        <span class="tech-tag">CRDT</span>
+                    </div>
+                </div>
+            </div> -->
+        </div>
+    </div>
+</section>
+
+
+    <!-- Tools & Methodologies -->
+    
+<section id="methodologies" class="tools-section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-badge">Tools & Process</span>
+            <h2 class="section-title">How I build calm, scalable launches</h2>
+            <p class="section-description">
+                From whiteboard to firmware patch - the stack stays observable, documented, and ready for the next release train.
+            </p>
+        </div>
+        <div class="tools-network-card">
+            <div class="tools-network">
+                <svg class="tools-network-svg" width="100%" height="100%" viewBox="0 0 1040 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M140,100 Q320,100 520,260" stroke="#444" stroke-width="2" stroke-dasharray="8 8"/>
+                    <path d="M520,60 Q520,160 520,260" stroke="#444" stroke-width="2" stroke-dasharray="8 8"/>
+                    <path d="M900,100 Q720,100 520,260" stroke="#444" stroke-width="2" stroke-dasharray="8 8"/>
+                    <path d="M100,260 Q320,260 520,260" stroke="#444" stroke-width="2" stroke-dasharray="8 8"/>
+                    <path d="M940,260 Q720,260 520,260" stroke="#444" stroke-width="2" stroke-dasharray="8 8"/>
+                    <path d="M140,420 Q320,420 520,260" stroke="#444" stroke-width="2" stroke-dasharray="8 8"/>
+                    <path d="M520,480 Q520,360 520,260" stroke="#444" stroke-width="2" stroke-dasharray="8 8"/>
+                    <path d="M900,420 Q720,420 520,260" stroke="#444" stroke-width="2" stroke-dasharray="8 8"/>
+                </svg>
+                <div class="tool-node tool-node--top-left">TS</div>
+                <div class="tool-node tool-node--top">React</div>
+                <div class="tool-node tool-node--top-right">Angular</div>
+                <div class="tool-node tool-node--left">Rust</div>
+                <div class="tool-node tool-node--right">Go</div>
+                <div class="tool-node tool-node--bottom-left">SQL</div>
+                <div class="tool-node tool-node--bottom">Kotlin</div>
+                <div class="tool-node tool-node--bottom-right">Embedded</div>
+                <div class="tool-node tool-node--center">Masum</div>
+            </div>
+        </div>
+        <div class="methodologies-grid">
+            <div class="methodology-card">
+                <div class="methodology-icon">&#128755;</div>
+                <h3>Architecture blueprints</h3>
+                <p>Sequence diagrams, ADRs, and typed contracts keep React, Rust, Go, and Kotlin contributors aligned.</p>
+            </div>
+            <div class="methodology-card">
+                <div class="methodology-icon">&#129514;</div>
+                <h3>Hands-on delivery</h3>
+                <p>Pairing on features, codemods, and CI pipelines to keep velocity high without trading reliability.</p>
+            </div>
+            <div class="methodology-card">
+                <div class="methodology-icon">&#128200;</div>
+                <h3>Instrumentation first</h3>
+                <p>OpenTelemetry, structured logs, and synthetic checks so every rollout comes with real-time feedback.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Experience Timeline -->
+    
+<section id="experience" class="experience-section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-badge">Experience</span>
+            <h2 class="section-title">Roles where I built & led</h2>
+            <p class="section-description">
+                Pairing engineering leadership with hands-on delivery across SaaS, fintech, and embedded telemetry.
+            </p>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">February 2025  -  October 2025 &middot; Remote</div>
+                    <h3>Lead Rust Engineer</h3>
+                    <h4>Sarajevo, Bosnia</h4>
+                    <ul>
+                        <li>Built a Rust based social media automation platform implementing auth, scheduling, human-like interactions, and OpenAI API integration.</li>
+                        <li>Implemented anti-bot-detection logic to reduce shadow bans.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">July 2018  -  May 2023 &middot; Dhaka</div>
+                    <h3>Lead Mobile Developer</h3>
+                    <h4>BrilliantByte</h4>
+                    <ul>
+                        <li>Developed native and hybrid Android apps using Kotlin, Apache Cordova, Capacitor.</li>
+                        <li>Maintained Google Play Console compliance for 32 live apps on Google Play Store.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">August 2015  -  March 2018 &middot; Pabna</div>
+                    <h3>Web Developer, System Admin</h3>
+                    <h4>A Local Political Organization</h4>
+                    <ul>
+                        <li>Built and maintained multiple public facing sites for a political party using WordPress.</li>
+                        <li>Deployed to VPS with CloudPanel, Caddy/Nginx and Customized themes, plugins to match clients needs.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">March 2013  -  April 2015 &middot; Pabna</div>
+                    <h3>Frontend Developer</h3>
+                    <h4>Wrapbootstrap</h4>
+                    <ul>
+                        <li>Developed SPA admin dashboard templates using JavaScript, SCSS/LESS, AJAX and automated workflow with Gulp/Grunt.</li>
+                        <li>Optimized responsive layouts for different browsers and early mobile screens.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    
+<section id="testimonials" class="testimonials-section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-badge">Partners</span>
+            <h2 class="section-title">Trusted by operators & founders</h2>
+            <p class="section-description">
+                Teams bring me in when they need someone who can debug the entire stack and keep shipping calm.
+            </p>
+        </div>
+        <!-- <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <div class="testimonial-quote">
+                        "Masumur dropped into our most chaotic launch window and shipped a Go + React feature set that steadied ops in days."
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Chiara Patel" />
+                    </div>
+                    <div class="author-info">
+                        <h4>Chiara Patel</h4>
+                        <p>COO, Fluxwave Labs</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <div class="testimonial-quote">
+                        "He speaks hardware, frontend, and infrastructure fluently - code reviewing our Rust firmware and Angular UI in the same afternoon."
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b47c?w=100&h=100&fit=crop&crop=face" alt="Aaron Shaw" />
+                    </div>
+                    <div class="author-info">
+                        <h4>Aaron Shaw</h4>
+                        <p>CTO, Orbio Systems</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <div class="testimonial-quote">
+                        "Our field teams finally had Kotlin + embedded tooling that just worked offline. Masumur's documentation made adoption effortless."
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Maya Ortiz" />
+                    </div>
+                    <div class="author-info">
+                        <h4>Maya Ortiz</h4>
+                        <p>Head of Product, AtlasPay</p>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+    </div>
+</section>
+
+
+    <!-- Contact -->
+    
+<section id="contact" class="contact-section">
+    <div class="container">
+        <div class="contact-content">
+            <div class="contact-info">
+                <h2>Have an ambitious roadmap? Let's de-risk it.</h2>
+                <p>Available for fractional leadership, architecture reviews, or focused build sprints across Angular, React, Rust, Go, SQL, Android, Kotlin, Automation and embedded.</p>
+                <div class="contact-methods">
+                    <div class="contact-method">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>m.rahman2444@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Remote &middot; GMT+6</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fas fa-link"></i>
+                        <div>
+                            <h4>Social</h4>
+                            <p>https://github.com/raaed0 &middot; linkedin.com/in/raaed0</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form name="contact" data-netlify="true">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="project">Project Type</label>
+                        <select id="project" name="project" required>
+                            <option value="">Select engagement</option>
+                            <option value="architecture">Architecture / review</option>
+                            <option value="platform">Platform build</option>
+                            <option value="mobile">Mobile & embedded</option>
+                            <option value="fractional">Automation</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Project Details</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Timeline, stack, goals" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <span>Start the conversation</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <i class="fas fa-terminal"></i>
+                    <span>Masumur Rahman</span>
+                </div>
+                <p>Full-stack engineer shipping resilient products across Typescript, Angular, React, Rust, Go, SQL, Android, Kotlin, and embedded systems.</p>
+                <div class="footer-social">
+                    <a href="https://github.com/raaed0" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/raaed0" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://x.com/raaedTech" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+                            <path d="M18.244 2h3.256l-7.093 8.106L22 22h-5.5l-4.3-5.675L7.5 22H0l7.59-8.896L0.5 2h5.5l4.061 5.323L18.244 2zm-2.2 17.35h1.803L7.099 4.544H5.16l10.884 14.806z" />
+                        </svg>
+                    </a>
+                    <a href="mailto:m.rahman2444@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Masumur Rahman. All rights reserved.</p>
+            <p>Built with curiosity, coffee, and many integration tests.</p>
+        </div>
+    </div>
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
